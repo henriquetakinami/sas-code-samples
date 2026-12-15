@@ -1,0 +1,26 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          DATA salary;
+4          INFILE DATALINES;
+5          INPUT year salary;
+6          DATALINES;
+15         ;
+16         RUN;
+
+NOTE: The data set WORK.SALARY has 8 observations and 2 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+17
+18         PROC PRINT DATA=salary;
+19         RUN;
+
+NOTE: There were 8 observations read from the data set WORK.SALARY.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

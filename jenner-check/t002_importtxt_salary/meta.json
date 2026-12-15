@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_importtxt_salary",
+  "source_file": "importtxt_file.sas",
+  "source_blob_sha": "606e3d1125d24aeeae73038daccb51484bdbcc29",
+  "source_commit": "3f61169a2c36cff9ad2dc23d99127bc0ceb0e95c",
+  "notes": "Reads year/salary pairs with the original INPUT statement; salary.txt is not in the repo, so 8 mock rows are embedded as DATALINES in place of the E:\\ path, followed by a PROC PRINT."
+}
