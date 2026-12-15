@@ -1,0 +1,26 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          DATA weightgain;
+4          INFILE DATALINES DSD MISSOVER FIRSTOBS=2;
+5          INPUT id source$ type$ weightgain;
+6          DATALINES;
+48         ;
+49         RUN;
+
+NOTE: The data set WORK.WEIGHTGAIN has 40 observations and 4 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+50
+51         PROC PRINT DATA=weightgain(obs=10);
+52         RUN;
+
+NOTE: There were 10 observations read from the data set WORK.WEIGHTGAIN.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

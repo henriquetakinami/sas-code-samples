@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_importcsv_weightgain",
+  "source_file": "importcsv_weightgain.sas",
+  "source_blob_sha": "5b171946fb52ba19e0efd77aaaf1bb57a8df13b9",
+  "source_commit": "3f61169a2c36cff9ad2dc23d99127bc0ceb0e95c",
+  "notes": "Reads the weightgain CSV with INFILE DSD MISSOVER FIRSTOBS=2 and INPUT as written; the 40 CSV rows are embedded as DATALINES in place of the local E:\\ path, followed by a PROC PRINT."
+}

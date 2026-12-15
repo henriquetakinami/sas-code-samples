@@ -1,0 +1,15 @@
+                                                   The Jenner System              07:45 Tuesday, December 15, 2026     1
+
+                                       Obs    id    source    type    weightgain
+
+                                         1     1     Beef     Low         90
+                                         2     2     Beef     Low         76
+                                         3     3     Beef     Low         90
+                                         4     4     Beef     Low         64
+                                         5     5     Beef     Low         86
+                                         6     6     Beef     Low         51
+                                         7     7     Beef     Low         72
+                                         8     8     Beef     Low         90
+                                         9     9     Beef     Low         95
+                                        10    10     Beef     Low         78
+
